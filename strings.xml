@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">PendaftaranEvent</string>
+    <string name="header_title">Pendaftaran Acara</string>
+    <string name="header_subtitle">Isi data diri Anda</string>
+    <string name="hint_nama">Nama Lengkap</string>
+    <string name="hint_usia">Usia</string>
+    <string name="btn_kirim">Kirim Data ke Form</string>
+    <string name="btn_info">Buka Info Event</string>
+    <string name="btn_kembali">Kembali</string>
+    <string name="hasil">Halo %1$s, usia Anda %2$d tahun. Pendaftaran berhasil!</string>
+</resources>D
